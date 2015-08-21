@@ -6,4 +6,5 @@ Notes from SB3 setup on blizzard for Fall 2015
 * Updated all web-facing files for new mysql user/pass combination, and DB name "SubmissionBox3"
 * Create new database SubmissionBox3 in mysql
 
-    mysql> create database SubmissionBox3;
+`mysql> create database SubmissionBox3;`
+
