@@ -21,4 +21,4 @@ Then run commands in `scripts/CreateDatabase.sql`
 
 `mysql -u sb3adminuser -p SubmissionBox3 < CreateDatabase.sql`
 
-(fails at the moment - investigating).
+(Note that the original had an incorrect type for StudentID in the Submission table).
