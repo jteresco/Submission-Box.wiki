@@ -25,3 +25,5 @@ Then run commands in `scripts/CreateDatabase.sql`
 
 * Added my courses and a test student with enrollment in those courses
 
+* Verify/fix permissions and ownership to 770 for courses directory all directories course directories within, owned by terescoj:sbwrite
+
