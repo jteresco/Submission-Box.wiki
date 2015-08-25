@@ -16,6 +16,8 @@ Notes from SB3 setup on blizzard for Fall 2015
      create user 'sb3adminuser'@'localhost' identified by 'ADMINPASSWORD';
      grant all privileges on SubmissionBox3.* to 'sb3adminuser'@'localhost';
      grant select on SubmissionBox3.* to 'sb3webuser'@'localhost';
+     grant insert on SubmissionBox3.* to 'sb3webuser'@'localhost';
+     grant update on SubmissionBox3.* to 'sb3webuser'@'localhost';
 
 Then run commands in `scripts/CreateDatabase.sql`
 
